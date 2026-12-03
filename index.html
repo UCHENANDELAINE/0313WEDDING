@@ -40,6 +40,9 @@ h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);m
 .s-btn{width:100%;padding:14px;background:var(--pri);color:#FFF;border:none;border-radius:8px;font-size:16px;font-family:inherit;letter-spacing:2px;cursor:pointer;margin-top:8px}
 #ok{display:none;text-align:center;padding:25px 10px;color:var(--pri);line-height:1.9}
 footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
+  .invite-sec{position:relative;overflow:hidden}
+.invite-bg{position:absolute;inset:0;background:url('photo2.JPG') center/cover no-repeat;opacity:0.16;pointer-events:none;z-index:0}
+.invite-sec>*:not(.invite-bg){position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -55,7 +58,8 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <div class="date">2027.03.13  星期六  17:30</div>
 </header>
 
-<section class="sec">
+<section class="sec invite-sec">
+<div class="invite-bg"></div>
 <h2>誠摯邀請</h2>
 <p style="font-size:15px;color:#4A5866;line-height:2.1">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會，一起吃好喝好、分享我們的喜悅♡</p>
 </section>
