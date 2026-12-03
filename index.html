@@ -48,8 +48,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <body>
 <div class="box">
 <button class="m-btn" id="mb" onclick="tm()">🎵</button>
-<audio id="au" loop><source src="music.mp3" type="audio/mpeg"></audio>
-
+<audio id="au" loop preload="auto"><source src="music.mp3" type="audio/mpeg"><source src="https://soundhelix.com" type="audio/mpeg"></audio>
 <header class="hero">
 <p class="en">WEDDING INVITATION</p>
 <h1>『誠』功脫單，歡迎光『伶』</h1>
@@ -105,8 +104,12 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <script>
 const SCRIPT_URL = "https://google.com";
 
-let p=0;function tm(){let a=document.getElementById("au"),b=document.getElementById("mb");p?(a.pause(),b.classList.remove("spin")):(a.play(),b.classList.add("spin"));p=!p}
-function td(){document.getElementById("dt").style.display=document.getElementById("at").value==="yes"?"block":"none"}
+funlet p=0,a=document.getElementById("au"),b=document.getElementById("mb");
+let p=0,a=document.getElementById("au"),b=document.getElementById("mb");
+function playAu(){if(!p){a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{})}}
+function tm(){p?(a.pause(),b.classList.remove("spin"),p=0):playAu()}
+["click","touchstart","scroll"].forEach(ev=>window.addEventListener(ev,playAu,{once:true}));
+  getElementById("at").value==="yes"?"block":"none"}
 document.getElementById("wf").onsubmit=function(e){
   e.preventDefault();
   let b=document.getElementById("sb");
