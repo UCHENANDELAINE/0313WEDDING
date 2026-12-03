@@ -104,21 +104,23 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <script>
 const SCRIPT_URL = "https://google.com";
 
-funlet p=0,a=document.getElementById("au"),b=document.getElementById("mb");
 let p=0,a=document.getElementById("au"),b=document.getElementById("mb");
 function playAu(){if(!p){a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{})}}
 function tm(){p?(a.pause(),b.classList.remove("spin"),p=0):playAu()}
 ["click","touchstart","scroll"].forEach(ev=>window.addEventListener(ev,playAu,{once:true}));
-  getElementById("at").value==="yes"?"block":"none"}
+
+function td(){document.getElementById("dt").style.display=document.getElementById("at").value==="yes"?"block":"none"}
+
 document.getElementById("wf").onsubmit=function(e){
   e.preventDefault();
-  let b=document.getElementById("sb");
-  b.innerText="資料傳送中...";
-  b.disabled=true;
+  let btn=document.getElementById("sb");
+  btn.innerText="資料傳送中...";
+  btn.disabled=true;
   fetch(SCRIPT_URL,{method:"POST",body:new FormData(this)})
     .then(()=>{document.getElementById("wf").style.display="none";document.getElementById("ok").style.display="block"})
-    .catch(()=>{alert("傳送發生一點小問題，請檢查網路後再試一次！");b.innerText="送出回覆";b.disabled=false});
+    .catch(()=>{alert("傳送發生一點小問題，請檢查網路後再試一次！");btn.innerText="送出回覆";btn.disabled=false});
 };
 </script>
+
 </body>
 </html>
