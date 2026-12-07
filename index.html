@@ -6,11 +6,11 @@
 <title>『誠』功脫單，歡迎光『伶』｜禹誠 ♡ 怡伶</title>
 <meta property="og:title" content="『誠』功脫單，歡迎光『伶』｜禹誠 ♡ 怡伶 婚禮電子喜帖">
 <meta property="og:description" content="2027/03/13 (六) 17:30 @ W`SECRET -莊園-，婚姻 1.0 正式上線，誠摯邀請您前來參加發布會！">
-<meta property="og:image" content="https://github.io">
-  <meta property="og:url" content="https://elaine8423.github.io/uchen-elaine/">
+<meta property="og:image" content="https://elaine8423.github.io/uchen-elaine/photo1.JPG">
+<meta property="og:url" content="https://elaine8423.github.io/uchen-elaine/">
 <meta property="og:type" content="website">
 <style>
-@font-face{font-family:'jf-openhuninn';src:url('https://jsdelivr.net') format('woff2');font-display:swap}
+@font-face{font-family:'jf-openhuninn';src:url('https://cdn.jsdelivr.net/gh/justfont/open-huninn-font@master/font/jf-openhuninn-2.0.woff2') format('woff2');font-display:swap}
 :root{--bg:#F4F7FA;--card:#FFF;--pri:#5A7694;--acc:#B0C4D8;--txt:#384452}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);line-height:1.8;display:flex;justify-content:center}
@@ -48,7 +48,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <body>
 <div class="box">
 <button class="m-btn" id="mb" onclick="tm()">🎵</button>
-<audio id="au" loop preload="auto"><source src="music.mp3" type="audio/mpeg"><source src="https://soundhelix.com" type="audio/mpeg"></audio>
+<audio id="au" loop preload="auto"><source src="music.mp3" type="audio/mpeg"></audio>
 <header class="hero">
 <p class="en">WEDDING INVITATION</p>
 <h1>『誠』功脫單，歡迎光『伶』</h1>
@@ -72,7 +72,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <div class="lbl">LOCATION</div>
 <div class="val">W`SECRET -莊園-</div>
 <div class="sub">717臺南市仁德區太子里太子路77號</div>
-<a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn">📍 開啟 Google 地圖導航</a>
+<a href="https://www.google.com/maps/search/?api=1&query=717臺南市仁德區太子里太子路77號" target="_blank" rel="noopener noreferrer" class="btn">📍 開啟 Google 地圖導航</a>
 </div>
 </section>
 
@@ -87,11 +87,11 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <div id="dt">
 <div class="fg"><label>出席總人數（含自己）?</label><select name="num"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
 <div class="fg"><label>需要幾張兒童座椅?</label><select name="chair"><option>0 (不需要)</option><option>1</option><option>2</option><option>3</option></select></div>
-<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無（皆為一般葷食）</option><option>有（需要素食餐點）</option></select></div>
+<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無（皆為一般葷食）</option><option>有（請在下方備註素食人數與種類，如：全素/蛋奶素）</option></select></div>
 <div class="fg"><label>請問當天預計如何前往婚宴會館？</label><select name="car"><option>開車前往，需要 1 個車位</option><option>開車前往，需要 2 個車位（若攜家帶眷分開抵達）</option><option>搭乘大眾運輸 / 計程車（不需車位）</option><option>尚不確定（近婚期會再與您確認）</option><option>其他</option></select></div>
 <div class="fg"><label>需要實體喜帖寄送地址（選填）</label><input type="text" name="addr" placeholder="若需紙本喜帖請填寫郵遞區號與地址"></div>
 </div>
-<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 & 怡伶說的話..."></textarea></div>
+<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言（若有素食人數/種類也請寫在這裡）</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 & 怡伶說的話，或素食人數與種類..."></textarea></div>
 <button type="submit" class="s-btn" id="sb">送出回覆</button>
 </form>
 <div id="ok">✨ 感謝您的回覆！<br>禹誠 & 怡伶 已經收到您的資訊，<br>期待婚禮當天相見！</div>
@@ -102,7 +102,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 </div>
 
 <script>
-const SCRIPT_URL = "https://google.com";
+const SCRIPT_URL = "https://script.google.com/macros/s/你的部署ID/exec";
 
 let p=0,a=document.getElementById("au"),b=document.getElementById("mb");
 function playAu(){if(!p){a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{})}}
@@ -116,7 +116,7 @@ document.getElementById("wf").onsubmit=function(e){
   let btn=document.getElementById("sb");
   btn.innerText="資料傳送中...";
   btn.disabled=true;
-  fetch(SCRIPT_URL,{method:"POST",body:new FormData(this)})
+  fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",body:new FormData(this)})
     .then(()=>{document.getElementById("wf").style.display="none";document.getElementById("ok").style.display="block"})
     .catch(()=>{alert("傳送發生一點小問題，請檢查網路後再試一次！");btn.innerText="送出回覆";btn.disabled=false});
 };
