@@ -18,13 +18,13 @@ body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);
 @keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
 .m-btn{position:fixed;top:16px;right:16px;z-index:99;background:rgba(255,255,255,.92);border:1px solid var(--acc);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 .spin{animation:rot 4s linear infinite}@keyframes rot{100%{transform:rotate(360deg)}}
-.hero{text-align:center;padding:34px 20px 36px;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
+.hero{text-align:center;padding:32px 20px 34px;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
 .en{letter-spacing:3px;font-size:12px;color:var(--pri);margin-bottom:14px}
-.pic{width:76%;max-width:300px;margin:0 auto 18px;border-radius:300px 300px 24px 24px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
+.pic{width:76%;max-width:300px;margin:0 auto 16px;border-radius:300px 300px 24px 24px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
 .pic img{width:100%;height:auto;display:block}
-h1{font-size:clamp(17px,4.8vw,21px);letter-spacing:1px;margin-bottom:10px;white-space:nowrap;color:var(--txt)}
-.names{font-size:21px;font-weight:700;letter-spacing:3px;color:var(--pri)}
-.date{font-size:14px;font-weight:700;letter-spacing:2px;color:#6A7885;margin-top:4px}
+h1{font-size:clamp(15px,4.1vw,18px);font-weight:300;letter-spacing:1.5px;margin-bottom:8px;white-space:nowrap;color:#4A5866}
+.names{font-size:25px;font-weight:700;letter-spacing:3px;color:var(--pri)}
+.date{font-size:14px;font-weight:700;letter-spacing:1.5px;color:#6A7885;margin-top:4px}
 .sec{padding:60px 25px;text-align:center}
 h2{font-size:21px;color:var(--pri);letter-spacing:3px;margin-bottom:18px}
 h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);margin:8px auto 0}
@@ -36,9 +36,9 @@ h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);m
 .cal-head{font-size:14px;font-weight:700;color:var(--pri);letter-spacing:2px;margin-bottom:10px}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:12px;align-items:center}
 .cal-w{color:#8A99A8;font-size:11px;padding-bottom:4px}
-.cal-d{height:30px;display:flex;align-items:center;justify-content:center;color:var(--txt)}
-.cal-heart{position:relative;color:#FFF;font-weight:700;z-index:1}
-.cal-heart::before{content:'♥';position:absolute;font-size:32px;color:#E07A8C;z-index:-1;line-height:1;top:50%;left:50%;transform:translate(-50%,-52%)}
+.cal-d{height:32px;display:flex;align-items:center;justify-content:center;color:var(--txt)}
+.cal-heart{position:relative;color:#D65A75;font-weight:700;z-index:1}
+.cal-heart svg{position:absolute;width:32px;height:32px;top:50%;left:50%;transform:translate(-50%,-48%);z-index:-1;pointer-events:none}
 .addr-link{color:#6A7885;text-decoration:underline;text-underline-offset:3px}
 .map-wrap{margin:14px 0 18px;border-radius:12px;overflow:hidden;border:1px solid #E1E8F0}
 .map-wrap iframe{width:100%;height:220px;border:0;display:block}
@@ -58,13 +58,13 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <body>
 <div class="box">
 <button type="button" class="m-btn" id="mb" onclick="tm()" aria-label="背景音樂開關">🎵</button>
-<audio id="au" src="music1.mp3" loop preload="auto" playsinline></audio>
+<audio id="au" loop preload="auto" playsinline><source src="music1.mp3" type="audio/mpeg"></audio>
 <header class="hero">
 <p class="en">OUR WEDDING DAY</p>
 <div class="pic"><img src="photo1.jpg" alt="禹誠與怡伶婚紗照"></div>
 <h1>『誠』功脫單，歡迎光『伶』</h1>
 <div class="names">禹誠 &amp; 怡伶</div>
-<div class="date">2027.03.13  星期六  18:00</div>
+<div class="date">2027.03.13(六) 18:00</div>
 </header>
 
 <section class="sec invite-sec">
@@ -83,7 +83,8 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <div class="cal-grid">
 <div class="cal-w">日</div><div class="cal-w">一</div><div class="cal-w">二</div><div class="cal-w">三</div><div class="cal-w">四</div><div class="cal-w">五</div><div class="cal-w">六</div>
 <div class="cal-d"></div><div class="cal-d">1</div><div class="cal-d">2</div><div class="cal-d">3</div><div class="cal-d">4</div><div class="cal-d">5</div><div class="cal-d">6</div>
-<div class="cal-d">7</div><div class="cal-d">8</div><div class="cal-d">9</div><div class="cal-d">10</div><div class="cal-d">11</div><div class="cal-d">12</div><div class="cal-d cal-heart">13</div>
+<div class="cal-d">7</div><div class="cal-d">8</div><div class="cal-d">9</div><div class="cal-d">10</div><div class="cal-d">11</div><div class="cal-d">12</div>
+<div class="cal-d cal-heart">13<svg viewBox="0 0 32 32" fill="none" stroke="#F07894" stroke-width="2.2"><path d="M16 28.2C16 28.2 3.5 20.1 3.5 11.2C3.5 7.2 6.7 4 10.7 4C13.1 4 15.1 5.2 16 7C16.9 5.2 18.9 4 21.3 4C25.3 4 28.5 7.2 28.5 11.2C28.5 20.1 16 28.2 16 28.2Z"/></svg></div>
 <div class="cal-d">14</div><div class="cal-d">15</div><div class="cal-d">16</div><div class="cal-d">17</div><div class="cal-d">18</div><div class="cal-d">19</div><div class="cal-d">20</div>
 <div class="cal-d">21</div><div class="cal-d">22</div><div class="cal-d">23</div><div class="cal-d">24</div><div class="cal-d">25</div><div class="cal-d">26</div><div class="cal-d">27</div>
 <div class="cal-d">28</div><div class="cal-d">29</div><div class="cal-d">30</div><div class="cal-d">31</div><div class="cal-d"></div><div class="cal-d"></div><div class="cal-d"></div>
@@ -135,7 +136,12 @@ function playAu(){
 }
 function tm(){
   if(p){a.pause();b.classList.remove("spin");p=0;}
-  else{a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{alert("音樂無法播放，請確認 music1.mp3 已上傳且網址可直接開啟。")});}
+  else{
+    a.load();
+    a.play().then(()=>{p=1;b.classList.add("spin")}).catch((err)=>{
+      alert("音樂無法播放（" + err.name + "），請直接測試 https://elaine8423.github.io/uchen-elaine/music1.mp3 是否能開啟。");
+    });
+  }
 }
 ["click","touchstart","pointerdown"].forEach(ev=>window.addEventListener(ev,playAu,{once:true}));
 
