@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>『誠』功脫單，歡迎光『伶』｜禹誠 ♡ 怡伶</title>
-<meta property="og:title" content="『誠』功脫單，歡迎光『伶』｜禹誠 ♡ 怡伶 婚禮電子喜帖">
-<meta property="og:description" content="2027/03/13 (六) 17:30 @ W`SECRET -莊園-，婚姻 1.0 正式上線，誠摯邀請您前來參加發布會！">
+<title>『誠』功脫單，歡迎光『伶』｜禹誠 & 怡伶</title>
+<meta property="og:title" content="『誠』功脫單，歡迎光『伶』｜禹誠 & 怡伶 婚禮電子喜帖">
+<meta property="og:description" content="2027/03/13 (六) 18:00 @ W`SECRET -莊園-，婚姻 1.0 正式上線，誠摯邀請您前來參加發布會！">
 <meta property="og:image" content="https://elaine8423.github.io/uchen-elaine/photo1.jpg">
 <meta property="og:url" content="https://elaine8423.github.io/uchen-elaine/">
 <meta property="og:type" content="website">
@@ -16,15 +16,15 @@
 body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);line-height:1.8;display:flex;justify-content:center}
 .box{width:100%;max-width:480px;background:var(--bg);min-height:100vh;box-shadow:0 10px 30px rgba(0,0,0,.08);position:relative;animation:fade 1s ease}
 @keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-.m-btn{position:fixed;top:18px;right:18px;z-index:99;background:rgba(255,255,255,.9);border:1px solid var(--acc);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:18px}
+.m-btn{position:fixed;top:16px;right:16px;z-index:99;background:rgba(255,255,255,.92);border:1px solid var(--acc);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 .spin{animation:rot 4s linear infinite}@keyframes rot{100%{transform:rotate(360deg)}}
-.hero{text-align:center;padding:55px 25px 60px;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
-.en{letter-spacing:3px;font-size:12px;color:var(--pri);margin-bottom:8px}
-h1{font-size:26px;letter-spacing:2px;margin-bottom:22px}
-.pic{width:86%;margin:0 auto 22px;border-radius:300px 300px 24px 24px;overflow:hidden;border:6px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
+.hero{text-align:center;padding:34px 20px 36px;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
+.en{letter-spacing:3px;font-size:12px;color:var(--pri);margin-bottom:14px}
+.pic{width:76%;max-width:300px;margin:0 auto 18px;border-radius:300px 300px 24px 24px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
 .pic img{width:100%;height:auto;display:block}
-.names{font-size:24px;font-weight:700;letter-spacing:4px;color:var(--pri)}
-.date{font-size:15px;font-weight:700;letter-spacing:2px;color:#6A7885;margin-top:4px}
+h1{font-size:clamp(17px,4.8vw,21px);letter-spacing:1px;margin-bottom:10px;white-space:nowrap;color:var(--txt)}
+.names{font-size:21px;font-weight:700;letter-spacing:3px;color:var(--pri)}
+.date{font-size:14px;font-weight:700;letter-spacing:2px;color:#6A7885;margin-top:4px}
 .sec{padding:60px 25px;text-align:center}
 h2{font-size:21px;color:var(--pri);letter-spacing:3px;margin-bottom:18px}
 h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);margin:8px auto 0}
@@ -32,6 +32,13 @@ h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);m
 .lbl{font-size:12px;color:var(--pri);letter-spacing:2px}
 .val{font-size:16px;margin:3px 0}
 .sub{font-size:14px;color:#6A7885;margin-bottom:16px}
+.cal{margin:14px auto 22px;max-width:300px;background:#F9FBFD;border:1px solid #E1E8F0;border-radius:14px;padding:14px 12px}
+.cal-head{font-size:14px;font-weight:700;color:var(--pri);letter-spacing:2px;margin-bottom:10px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:12px;align-items:center}
+.cal-w{color:#8A99A8;font-size:11px;padding-bottom:4px}
+.cal-d{height:30px;display:flex;align-items:center;justify-content:center;color:var(--txt)}
+.cal-heart{position:relative;color:#FFF;font-weight:700;z-index:1}
+.cal-heart::before{content:'♥';position:absolute;font-size:32px;color:#E07A8C;z-index:-1;line-height:1;top:50%;left:50%;transform:translate(-50%,-52%)}
 .addr-link{color:#6A7885;text-decoration:underline;text-underline-offset:3px}
 .map-wrap{margin:14px 0 18px;border-radius:12px;overflow:hidden;border:1px solid #E1E8F0}
 .map-wrap iframe{width:100%;height:220px;border:0;display:block}
@@ -50,14 +57,14 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 </head>
 <body>
 <div class="box">
-<button class="m-btn" id="mb" onclick="tm()">🎵</button>
-<audio id="au" loop preload="auto"><source src="music1.mp3" type="audio/mpeg"></audio>
+<button type="button" class="m-btn" id="mb" onclick="tm()" aria-label="背景音樂開關">🎵</button>
+<audio id="au" src="music1.mp3" loop preload="auto" playsinline></audio>
 <header class="hero">
-<p class="en">WEDDING INVITATION</p>
-<h1>『誠』功脫單，歡迎光『伶』</h1>
+<p class="en">OUR WEDDING DAY</p>
 <div class="pic"><img src="photo1.jpg" alt="禹誠與怡伶婚紗照"></div>
-<div class="names">禹誠 ， 怡伶</div>
-<div class="date">2027.03.13  星期六  17:30</div>
+<h1>『誠』功脫單，歡迎光『伶』</h1>
+<div class="names">禹誠 &amp; 怡伶</div>
+<div class="date">2027.03.13  星期六  18:00</div>
 </header>
 
 <section class="sec invite-sec">
@@ -69,9 +76,19 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <section class="sec">
 <h2>婚宴資訊</h2>
 <div class="card">
-<div class="lbl">DATE & TIME</div>
-<div class="val">2027/03/13 星期六 17:30</div>
-<div class="sub">敬請準時入席，共享晚宴</div>
+<div class="lbl">DATE &amp; TIME</div>
+<div class="val">2027/03/13 星期六 18:00</div>
+<div class="cal">
+<div class="cal-head">2027 . 03</div>
+<div class="cal-grid">
+<div class="cal-w">日</div><div class="cal-w">一</div><div class="cal-w">二</div><div class="cal-w">三</div><div class="cal-w">四</div><div class="cal-w">五</div><div class="cal-w">六</div>
+<div class="cal-d"></div><div class="cal-d">1</div><div class="cal-d">2</div><div class="cal-d">3</div><div class="cal-d">4</div><div class="cal-d">5</div><div class="cal-d">6</div>
+<div class="cal-d">7</div><div class="cal-d">8</div><div class="cal-d">9</div><div class="cal-d">10</div><div class="cal-d">11</div><div class="cal-d">12</div><div class="cal-d cal-heart">13</div>
+<div class="cal-d">14</div><div class="cal-d">15</div><div class="cal-d">16</div><div class="cal-d">17</div><div class="cal-d">18</div><div class="cal-d">19</div><div class="cal-d">20</div>
+<div class="cal-d">21</div><div class="cal-d">22</div><div class="cal-d">23</div><div class="cal-d">24</div><div class="cal-d">25</div><div class="cal-d">26</div><div class="cal-d">27</div>
+<div class="cal-d">28</div><div class="cal-d">29</div><div class="cal-d">30</div><div class="cal-d">31</div><div class="cal-d"></div><div class="cal-d"></div><div class="cal-d"></div>
+</div>
+</div>
 <div class="lbl">LOCATION</div>
 <div class="val">W`SECRET -莊園-</div>
 <div class="sub"><a href="https://maps.app.goo.gl/P4R2LGAa7bEqfm8J7" target="_blank" rel="noopener noreferrer" class="addr-link">717臺南市仁德區太子里太子路77號</a></div>
@@ -83,7 +100,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 </section>
 
 <section class="sec">
-<h2>出席回覆 RSVP</h2>
+<h2>出席回覆</h2>
 <div class="card form">
 <form id="wf">
 <div class="fg"><label>您的大名? *</label><input type="text" name="name" required placeholder="請輸入您的大名"></div>
@@ -93,27 +110,34 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <div id="dt">
 <div class="fg"><label>出席總人數（含自己）?</label><select name="num"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
 <div class="fg"><label>需要幾張兒童座椅?</label><select name="chair"><option>0 (不需要)</option><option>1</option><option>2</option><option>3</option></select></div>
-<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無（皆為一般葷食）</option><option>有（請在下方備註素食人數與種類，如：全素/蛋奶素）</option></select></div>
+<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無</option><option>有</option></select></div>
 <div class="fg"><label>請問當天預計如何前往婚宴會館？</label><select name="car"><option>開車前往，需要 1 個車位</option><option>開車前往，需要 2 個車位（若攜家帶眷分開抵達）</option><option>搭乘大眾運輸 / 計程車（不需車位）</option><option>尚不確定（近婚期會再與您確認）</option><option>其他</option></select></div>
 <div class="fg"><label>需要實體喜帖寄送地址（選填）</label><input type="text" name="addr" placeholder="若需紙本喜帖請填寫郵遞區號與地址"></div>
 </div>
-<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言（若有素食人數/種類也請寫在這裡）</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 & 怡伶說的話，或素食人數與種類..."></textarea></div>
+<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 &amp; 怡伶說的話..."></textarea></div>
 <button type="submit" class="s-btn" id="sb">送出回覆</button>
 </form>
-<div id="ok">✨ 感謝您的回覆！<br>禹誠 & 怡伶 已經收到您的資訊，<br>期待婚禮當天相見！</div>
+<div id="ok">✨ 感謝您的回覆！<br>禹誠 &amp; 怡伶 已經收到您的資訊，<br>期待婚禮當天相見！</div>
 </div>
 </section>
 
-<footer>『誠』功脫單，歡迎光『伶』 — 禹誠 ♡ 怡伶 2027.03.13</footer>
+<footer>『誠』功脫單，歡迎光『伶』 — 禹誠 &amp; 怡伶 2027.03.13</footer>
 </div>
 
 <script>
 const SCRIPT_URL = "https://script.google.com/macros/s/你的部署ID/exec";
 
 let p=0,a=document.getElementById("au"),b=document.getElementById("mb");
-function playAu(){if(!p){a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{})}}
-function tm(){p?(a.pause(),b.classList.remove("spin"),p=0):playAu()}
-["click","touchstart","scroll"].forEach(ev=>window.addEventListener(ev,playAu,{once:true}));
+function playAu(){
+  if(!p){
+    a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{});
+  }
+}
+function tm(){
+  if(p){a.pause();b.classList.remove("spin");p=0;}
+  else{a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{alert("音樂無法播放，請確認 music1.mp3 已上傳且網址可直接開啟。")});}
+}
+["click","touchstart","pointerdown"].forEach(ev=>window.addEventListener(ev,playAu,{once:true}));
 
 function td(){document.getElementById("dt").style.display=document.getElementById("at").value==="yes"?"block":"none"}
 
