@@ -14,48 +14,48 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:'jf-openhuninn';src:url('https://cdn.jsdelivr.net/gh/justfont/open-huninn-font@master/font/jf-openhuninn-2.0.woff2') format('woff2');font-display:swap}
-:root{--bg:#F4F7FA;--card:#FFF;--pri:#5A7694;--acc:#B0C4D8;--txt:#384452}
+:root{--bg:#F7F2EC;--card:#FFFDF9;--pri:#8C6D53;--acc:#D6C3AE;--txt:#4A3F35}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);line-height:1.8;display:flex;justify-content:center}
-.box{width:100%;max-width:480px;background:var(--bg);min-height:100vh;box-shadow:0 10px 30px rgba(0,0,0,.08);position:relative;animation:fade 1s ease}
+body{font-family:'jf-openhuninn',sans-serif;background:#EDE4D8;color:var(--txt);line-height:1.8;display:flex;justify-content:center}
+.box{width:100%;max-width:480px;background:var(--bg);min-height:100vh;box-shadow:0 10px 30px rgba(74,63,53,.08);position:relative;animation:fade 1s ease}
 @keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-.m-btn{position:fixed;top:14px;right:14px;z-index:99;background:rgba(255,255,255,.9);border:1px solid var(--acc);border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:17px}
+.m-btn{position:fixed;top:14px;right:14px;z-index:99;background:rgba(255,253,249,.92);border:1px solid var(--acc);border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:17px}
 .spin{animation:rot 4s linear infinite}@keyframes rot{100%{transform:rotate(360deg)}}
-.hero{height:100svh;min-height:580px;max-height:860px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px 20px 24px;background:linear-gradient(to bottom,#DFE8F2,var(--bg));overflow:hidden}
-.en{font-family:'Cormorant Garamond',serif;letter-spacing:4px;font-size:13.5px;font-weight:600;color:var(--pri);margin-bottom:14px}
-.pic{width:68%;max-width:270px;aspect-ratio:3/4.6;max-height:50svh;margin:0 auto 16px;border-radius:300px 300px 20px 20px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
-.pic img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
-h1{font-family:'Noto Serif TC',serif;font-size:15.5px;font-weight:400;letter-spacing:2.5px;color:#4A5866;margin-bottom:8px}
-.names{font-family:'Noto Serif TC',serif;font-size:30px;font-weight:700;letter-spacing:5px;color:var(--pri);margin-bottom:12px;line-height:1.3}
-.date{font-size:14px;font-weight:700;letter-spacing:2px;color:#6A7885}
-.sec{padding:60px 25px;text-align:center}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px 20px 18px;background:linear-gradient(to bottom,#EAE0D5,var(--bg))}
+.en{font-family:'Cormorant Garamond',serif;letter-spacing:4px;font-size:13px;font-weight:600;color:var(--pri);margin-bottom:8px}
+.pic{width:66%;max-width:255px;aspect-ratio:3/3.8;max-height:46svh;margin:0 auto 10px;border-radius:300px 300px 20px 20px;overflow:hidden;border:5px solid #FFF;background:#FAF7F2;box-shadow:0 10px 25px rgba(140,109,83,.16)}
+.pic img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+h1{font-family:'Noto Serif TC',serif;font-size:15px;font-weight:400;letter-spacing:2.5px;color:#5D4E40;margin-bottom:6px;line-height:1.4}
+.names{font-family:'Noto Serif TC',serif;font-size:28px;font-weight:700;letter-spacing:5px;color:var(--pri);margin-bottom:12px;line-height:1.25}
+.date{font-size:13.5px;font-weight:700;letter-spacing:2px;color:#7D6A58;line-height:1.4}
+.sec{padding:58px 25px;text-align:center}
 h2{font-size:21px;color:var(--pri);letter-spacing:3px;margin-bottom:18px}
 h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);margin:8px auto 0}
-.card{background:var(--card);padding:26px 20px;border-radius:18px;border:1px solid #E1E8F0;box-shadow:0 5px 20px rgba(0,0,0,.03)}
+.card{background:var(--card);padding:26px 20px;border-radius:18px;border:1px solid #E8DFD3;box-shadow:0 5px 20px rgba(74,63,53,.04)}
 .lbl{font-size:12px;color:var(--pri);letter-spacing:2px}
 .val{font-size:16px;margin:3px 0}
-.sub{font-size:14px;color:#6A7885;margin-bottom:16px}
-.cal-box{margin:12px auto 20px;padding:14px 10px;background:#F9FBFD;border-radius:14px;border:1px solid #E6EEF5;max-width:300px}
+.sub{font-size:14px;color:#7D6A58;margin-bottom:16px}
+.cal-box{margin:12px auto 20px;padding:14px 10px;background:#FAF6F0;border-radius:14px;border:1px solid #EAE0D5;max-width:300px}
 .cal-title{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;letter-spacing:3px;color:var(--pri);margin-bottom:10px}
-.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:6px;text-align:center;font-size:12.5px;color:#5A6875}
-.cal-head{font-size:11px;color:#8A99A8;padding-bottom:4px;border-bottom:1px solid #E6EEF5;margin-bottom:4px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:6px;text-align:center;font-size:12.5px;color:#6E5D4F}
+.cal-head{font-size:11px;color:#9C8977;padding-bottom:4px;border-bottom:1px solid #EAE0D5;margin-bottom:4px}
 .cal-day{height:30px;display:flex;align-items:center;justify-content:center;position:relative}
 .cal-heart{color:#D46A84;font-weight:700}
 .cal-heart svg{position:absolute;width:30px;height:30px;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
 .cal-heart span{position:relative;z-index:1;font-size:12px}
-.map-wrap{margin:14px 0 18px;border-radius:12px;overflow:hidden;border:1px solid #E1E8F0}
+.map-wrap{margin:14px 0 18px;border-radius:12px;overflow:hidden;border:1px solid #E8DFD3}
 .map-wrap iframe{width:100%;height:220px;border:0;display:block}
 .btn{display:inline-block;padding:10px 22px;background:var(--pri);color:#FFF;text-decoration:none;border-radius:25px;font-size:14px}
-.dc-text{font-size:14.5px;color:#4A5866;line-height:2.05;margin-bottom:18px}
+.dc-text{font-size:14.5px;color:#5D4E40;line-height:2.05;margin-bottom:18px}
 .swatches{display:flex;justify-content:center;align-items:center;gap:14px}
 .dot{width:24px;height:24px;border-radius:50%;border:2px solid #FFF;box-shadow:0 2px 6px rgba(0,0,0,.12)}
 .form{text-align:left}
 .fg{margin-bottom:18px}
 .fg label{display:block;font-size:14px;margin-bottom:5px;color:var(--pri)}
-.fg input,.fg select,.fg textarea{width:100%;padding:10px 12px;border:1px solid #CFD9E3;border-radius:8px;font-family:inherit;font-size:15px;background:#F9FBFD;color:var(--txt)}
+.fg input,.fg select,.fg textarea{width:100%;padding:10px 12px;border:1px solid #DFD3C3;border-radius:8px;font-family:inherit;font-size:15px;background:#FCF9F5;color:var(--txt)}
 .s-btn{width:100%;padding:14px;background:var(--pri);color:#FFF;border:none;border-radius:8px;font-size:16px;font-family:inherit;letter-spacing:2px;cursor:pointer;margin-top:8px}
 #ok{display:none;text-align:center;padding:25px 10px;color:var(--pri);line-height:1.9}
-footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
+footer{text-align:center;padding:30px 20px;font-size:13px;color:#9C8977}
 .invite-sec{position:relative;overflow:hidden;min-height:420px;display:flex;flex-direction:column;justify-content:center}
 .invite-bg{position:absolute;top:50%;left:0;transform:translateY(-50%);width:100%;height:auto;opacity:0.18;pointer-events:none;z-index:0}
 .invite-sec>*:not(.invite-bg){position:relative;z-index:1}
@@ -67,7 +67,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <audio id="au" loop preload="auto"><source src="music.mp3" type="audio/mpeg"></audio>
 <header class="hero">
 <p class="en">OUR WEDDING DAY</p>
-<div class="pic"><img src="photo1.jpg" alt="禹誠與怡伶婚紗照"></div>
+<div class="pic"><img src="photo.jpg" alt="禹誠與怡伶婚紗照"></div>
 <h1>『誠』功脫單，歡迎光『伶』</h1>
 <div class="names">禹誠 &amp; 怡伶</div>
 <div class="date">2027.03.13 (六) 18:00</div>
@@ -76,7 +76,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <section class="sec invite-sec">
 <img src="photo.jpg" class="invite-bg" alt="">
 <h2>誠摯邀請</h2>
-<p style="font-size:15px;color:#4A5866;line-height:2.1">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會，<br>一起吃好喝好、分享我們的喜悅 ♡</p>
+<p style="font-size:15px;color:#5D4E40;line-height:2.1">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會，<br>一起吃好喝好、分享我們的喜悅 ♡</p>
 </section>
 
 <section class="sec">
@@ -114,7 +114,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <section class="sec">
 <h2>DRESS CODE</h2>
 <div class="card">
-<p class="dc-text">沒有嚴格服裝限制，<br>大家穿得舒服、漂亮帥氣來參加就好´͈ ᵕ ͈`<br>如果想一起玩dress code，<br>歡迎帶一點奶茶、大地色元素，不勉強唷~</p>
+<p class="dc-text">沒有嚴格服裝限制，<br>大家穿得舒服、漂亮帥氣來參加就好！<br>如果想一起玩色系，<br>歡迎帶一點奶茶、大地色元素，不勉強唷~</p>
 <div class="swatches" aria-label="奶茶與大地色系參考色票">
 <span class="dot" style="background:#F3ECE1" title="燕麥奶"></span>
 <span class="dot" style="background:#DFCBB5" title="淺奶茶"></span>
@@ -136,14 +136,14 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <div id="dt">
 <div class="fg"><label>出席總人數（含自己）?</label><select name="num"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
 <div class="fg"><label>需要幾張兒童座椅?</label><select name="chair"><option>0 (不需要)</option><option>1</option><option>2</option><option>3</option></select></div>
-<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無</option><option>有</option></select></div>
+<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無（皆為一般葷食）</option><option>有（請在下方備註素食人數與種類，如：全素/蛋奶素）</option></select></div>
 <div class="fg"><label>請問當天預計如何前往婚宴會館？</label><select name="car"><option>開車前往，需要 1 個車位</option><option>開車前往，需要 2 個車位（若攜家帶眷分開抵達）</option><option>搭乘大眾運輸 / 計程車（不需車位）</option><option>尚不確定（近婚期會再與您確認）</option><option>其他</option></select></div>
 <div class="fg"><label>需要實體喜帖寄送地址（選填）</label><input type="text" name="addr" placeholder="若需紙本喜帖請填寫郵遞區號與地址"></div>
 </div>
-<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 &amp; 怡伶說的話，或素食人數與種類..."></textarea></div>
+<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言（若有素食人數/種類也請寫在這裡）</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 &amp; 怡伶說的話，或素食人數與種類..."></textarea></div>
 <button type="submit" class="s-btn" id="sb">送出回覆</button>
 </form>
-<div id="ok">✨ 感謝您的回覆！<br>禹誠 &amp; 怡伶 已經收到您的資訊ദ്ദി (⩌ᴗ⩌ )<br>期待婚禮當天相見~</div>
+<div id="ok">✨ 感謝您的回覆！<br>禹誠 &amp; 怡伶 已經收到您的資訊，<br>期待婚禮當天相見！</div>
 </div>
 </section>
 
