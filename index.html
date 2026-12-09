@@ -19,22 +19,30 @@
 body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);line-height:1.8;display:flex;justify-content:center}
 .box{width:100%;max-width:480px;background:var(--bg);min-height:100vh;box-shadow:0 10px 30px rgba(0,0,0,.08);position:relative;animation:fade 1s ease}
 @keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-.m-btn{position:fixed;top:18px;right:18px;z-index:99;background:rgba(255,255,255,.9);border:1px solid var(--acc);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:18px}
+.m-btn{position:fixed;top:14px;right:14px;z-index:99;background:rgba(255,255,255,.9);border:1px solid var(--acc);border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:17px}
 .spin{animation:rot 4s linear infinite}@keyframes rot{100%{transform:rotate(360deg)}}
-.hero{text-align:center;padding:55px 25px 60px;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
-.en{font-family:'Cormorant Garamond',serif;letter-spacing:4px;font-size:15px;font-weight:600;color:var(--pri);margin-bottom:10px}
-h1{font-family:'LXGW WenKai TC',serif;font-size:27px;font-weight:700;letter-spacing:2px;margin-bottom:22px}
-.pic{width:86%;margin:0 auto 24px;border-radius:300px 300px 24px 24px;overflow:hidden;border:6px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
-.pic img{width:100%;height:auto;display:block}
-.names{font-family:'LXGW WenKai TC',serif;font-size:32px;font-weight:700;letter-spacing:4px;color:var(--pri);margin-bottom:14px}
-.date{font-size:15px;font-weight:700;letter-spacing:2px;color:#6A7885}
-.sec{padding:65px 25px;text-align:center}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px 20px 28px;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
+.en{font-family:'Cormorant Garamond',serif;letter-spacing:4px;font-size:14px;font-weight:600;color:var(--pri);margin-bottom:14px}
+.pic{width:76%;max-width:300px;margin:0 auto 16px;border-radius:300px 300px 22px 22px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
+.pic img{width:100%;height:auto;max-height:48svh;object-fit:cover;display:block}
+h1{font-family:'LXGW WenKai TC',serif;font-size:18px;font-weight:400;letter-spacing:2px;color:#4A5866;margin-bottom:8px}
+.names{font-family:'LXGW WenKai TC',serif;font-size:32px;font-weight:700;letter-spacing:4px;color:var(--pri);margin-bottom:12px;line-height:1.3}
+.date{font-size:14.5px;font-weight:700;letter-spacing:2px;color:#6A7885}
+.sec{padding:60px 25px;text-align:center}
 h2{font-size:21px;color:var(--pri);letter-spacing:3px;margin-bottom:18px}
 h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);margin:8px auto 0}
 .card{background:var(--card);padding:26px 20px;border-radius:18px;border:1px solid #E1E8F0;box-shadow:0 5px 20px rgba(0,0,0,.03)}
 .lbl{font-size:12px;color:var(--pri);letter-spacing:2px}
 .val{font-size:16px;margin:3px 0}
 .sub{font-size:14px;color:#6A7885;margin-bottom:16px}
+.cal-box{margin:12px auto 20px;padding:14px 10px;background:#F9FBFD;border-radius:14px;border:1px solid #E6EEF5;max-width:300px}
+.cal-title{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;letter-spacing:3px;color:var(--pri);margin-bottom:10px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:6px;text-align:center;font-size:12.5px;color:#5A6875}
+.cal-head{font-size:11px;color:#8A99A8;padding-bottom:4px;border-bottom:1px solid #E6EEF5;margin-bottom:4px}
+.cal-day{height:30px;display:flex;align-items:center;justify-content:center;position:relative}
+.cal-heart{color:#D46A84;font-weight:700}
+.cal-heart svg{position:absolute;width:30px;height:30px;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.cal-heart span{position:relative;z-index:1;font-size:12px}
 .map-wrap{margin:14px 0 18px;border-radius:12px;overflow:hidden;border:1px solid #E1E8F0}
 .map-wrap iframe{width:100%;height:220px;border:0;display:block}
 .btn{display:inline-block;padding:10px 22px;background:var(--pri);color:#FFF;text-decoration:none;border-radius:25px;font-size:14px}
@@ -59,8 +67,8 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <audio id="au" loop preload="auto"><source src="music.mp3" type="audio/mpeg"></audio>
 <header class="hero">
 <p class="en">OUR WEDDING DAY</p>
-<h1>『誠』功脫單，歡迎光『伶』</h1>
 <div class="pic"><img src="photo.jpg" alt="禹誠與怡伶婚紗照"></div>
+<h1>『誠』功脫單，歡迎光『伶』</h1>
 <div class="names">禹誠 &amp; 怡伶</div>
 <div class="date">2027.03.13 (六) 18:00</div>
 </header>
@@ -68,15 +76,31 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <section class="sec invite-sec">
 <img src="photo.jpg" class="invite-bg" alt="">
 <h2>誠摯邀請</h2>
-<p style="font-size:15px;color:#4A5866;line-height:2.1">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會<br>一起吃好喝好、分享我們的喜悅 ♡</p>
+<p style="font-size:15px;color:#4A5866;line-height:2.1">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會，<br>一起吃好喝好、分享我們的喜悅 ♡</p>
 </section>
 
 <section class="sec">
 <h2>婚宴資訊</h2>
 <div class="card">
 <div class="lbl">DATE &amp; TIME</div>
-<div class="val">2027/03/13 星期六 18:00</div>
-<div class="sub">敬請準時入席，共享晚宴</div>
+<div class="val" style="margin-bottom:6px">2027/03/13 星期六 18:00</div>
+<div class="cal-box" aria-label="2027年3月行事曆，3月13日標記為婚禮日">
+<div class="cal-title">2027 . 03</div>
+<div class="cal-grid">
+<div class="cal-head">SUN</div><div class="cal-head">MON</div><div class="cal-head">TUE</div><div class="cal-head">WED</div><div class="cal-head">THU</div><div class="cal-head">FRI</div><div class="cal-head">SAT</div>
+<div class="cal-day"></div><div class="cal-day">1</div><div class="cal-day">2</div><div class="cal-day">3</div><div class="cal-day">4</div><div class="cal-day">5</div><div class="cal-day">6</div>
+<div class="cal-day">7</div><div class="cal-day">8</div><div class="cal-day">9</div><div class="cal-day">10</div><div class="cal-day">11</div><div class="cal-day">12</div>
+<div class="cal-day cal-heart">
+<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 31.2C18 31.2 4.5 22.3 4.5 12.6C4.5 8.1 8 4.8 12.2 4.8C14.8 4.8 17 6.1 18 8.1C19 6.1 21.2 4.8 23.8 4.8C28 4.8 31.5 8.1 31.5 12.6C31.5 22.3 18 31.2 18 31.2Z" stroke="#ffc0cb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<span>13</span>
+</div>
+<div class="cal-day">14</div><div class="cal-day">15</div><div class="cal-day">16</div><div class="cal-day">17</div><div class="cal-day">18</div><div class="cal-day">19</div><div class="cal-day">20</div>
+<div class="cal-day">21</div><div class="cal-day">22</div><div class="cal-day">23</div><div class="cal-day">24</div><div class="cal-day">25</div><div class="cal-day">26</div><div class="cal-day">27</div>
+<div class="cal-day">28</div><div class="cal-day">29</div><div class="cal-day">30</div><div class="cal-day">31</div><div class="cal-day"></div><div class="cal-day"></div><div class="cal-day"></div>
+</div>
+</div>
 <div class="lbl">LOCATION</div>
 <div class="val">W`SECRET -莊園-</div>
 <div class="sub">717臺南市仁德區太子里太子路77號</div>
