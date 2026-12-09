@@ -129,4 +129,47 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <h2>出席回覆 RSVP</h2>
 <div class="card form">
 <form id="wf">
-<div class="fg"><label>您的大名? *</label><input type="text" name="name" required placeholder="請輸入您
+<div class="fg"><label>您的大名? *</label><input type="text" name="name" required placeholder="請輸入您的大名"></div>
+<div class="fg"><label>與新人的關係 *</label><select name="rel" required><option>男方親友</option><option>女方親友</option><option>共同朋友</option></select></div>
+<div class="fg"><label>您的聯繫電話? *</label><input type="tel" name="tel" required placeholder="例如：0912-345-678"></div>
+<div class="fg"><label>是否出席婚宴 ? *</label><select name="att" id="at" onchange="td()" required><option value="yes">一定準時出席！</option><option value="no">無法參加，但我想留下給你們的祝福</option></select></div>
+<div id="dt">
+<div class="fg"><label>出席總人數（含自己）?</label><select name="num"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+<div class="fg"><label>需要幾張兒童座椅?</label><select name="chair"><option>0 (不需要)</option><option>1</option><option>2</option><option>3</option></select></div>
+<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無（皆為一般葷食）</option><option>有（請在下方備註素食人數與種類，如：全素/蛋奶素）</option></select></div>
+<div class="fg"><label>請問當天預計如何前往婚宴會館？</label><select name="car"><option>開車前往，需要 1 個車位</option><option>開車前往，需要 2 個車位（若攜家帶眷分開抵達）</option><option>搭乘大眾運輸 / 計程車（不需車位）</option><option>尚不確定（近婚期會再與您確認）</option><option>其他</option></select></div>
+<div class="fg"><label>需要實體喜帖寄送地址（選填）</label><input type="text" name="addr" placeholder="若需紙本喜帖請填寫郵遞區號與地址"></div>
+</div>
+<div class="fg"><label>有什麼想對我們說的話或對我們的祝福，歡迎在這裡留言（若有素食人數/種類也請寫在這裡）</label><textarea name="msg" rows="3" placeholder="寫下想對禹誠 &amp; 怡伶說的話，或素食人數與種類..."></textarea></div>
+<button type="submit" class="s-btn" id="sb">送出回覆</button>
+</form>
+<div id="ok">✨ 感謝您的回覆！<br>禹誠 &amp; 怡伶 已經收到您的資訊，<br>期待婚禮當天相見！</div>
+</div>
+</section>
+
+<footer>『誠』功脫單，歡迎光『伶』 — 禹誠 ♡ 怡伶 2027.03.13</footer>
+</div>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/你的部署ID/exec";
+
+let p=0,a=document.getElementById("au"),b=document.getElementById("mb");
+function playAu(){if(!p){a.play().then(()=>{p=1;b.classList.add("spin")}).catch(()=>{})}}
+function tm(){p?(a.pause(),b.classList.remove("spin"),p=0):playAu()}
+["click","touchstart","scroll"].forEach(ev=>window.addEventListener(ev,playAu,{once:true}));
+
+function td(){document.getElementById("dt").style.display=document.getElementById("at").value==="yes"?"block":"none"}
+
+document.getElementById("wf").onsubmit=function(e){
+  e.preventDefault();
+  let btn=document.getElementById("sb");
+  btn.innerText="資料傳送中...";
+  btn.disabled=true;
+  fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",body:new FormData(this)})
+    .then(()=>{document.getElementById("wf").style.display="none";document.getElementById("ok").style.display="block"})
+    .catch(()=>{alert("傳送發生一點小問題，請檢查網路後再試一次！");btn.innerText="送出回覆";btn.disabled=false});
+};
+</script>
+
+</body>
+</html>
