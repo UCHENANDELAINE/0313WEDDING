@@ -6,7 +6,7 @@
 <title>『誠』功脫單，歡迎光『伶』｜禹誠 & 怡伶</title>
 <meta property="og:title" content="『誠』功脫單，歡迎光『伶』｜禹誠 & 怡伶 婚禮電子喜帖">
 <meta property="og:description" content="2027/03/13 (六) 18:00 @ W`SECRET -莊園-，婚姻 1.0 正式上線，誠摯邀請您前來參加發布會！">
-<meta property="og:image" content="https://elaine8423.github.io/uchen-elaine/photo2.jpg">
+<meta property="og:image" content="https://elaine8423.github.io/uchen-elaine/photo1.jpg">
 <meta property="og:url" content="https://elaine8423.github.io/uchen-elaine/">
 <meta property="og:type" content="website">
 <style>
@@ -58,10 +58,10 @@ footer{text-align:center;padding:34px 20px;font-size:13px;color:#8A99A8}
 <body>
 <div class="box">
 <button type="button" class="m-btn" id="mb" onclick="tm()" aria-label="背景音樂開關">🎵</button>
-<audio id="au" loop preload="auto" playsinline><source src="music1.mp3" type="audio/mpeg"></audio>
+<audio id="au" loop preload="auto" playsinline><source src="music.mp3" type="audio/mpeg"></audio>
 <header class="hero">
 <p class="en">OUR WEDDING DAY</p>
-<div class="pic"><img src="photo1.jpg" alt="禹誠與怡伶婚紗照"></div>
+<div class="pic"><img src="photo2.jpg" alt="禹誠與怡伶婚紗照"></div>
 <h1>『誠』功脫單，歡迎光『伶』</h1>
 <div class="names">禹誠 &amp; 怡伶</div>
 <div class="date">2027.3.13 (六) 18:00</div>
@@ -111,7 +111,7 @@ footer{text-align:center;padding:34px 20px;font-size:13px;color:#8A99A8}
 <div id="dt">
 <div class="fg"><label>出席總人數（含自己）?</label><select name="num"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
 <div class="fg"><label>需要幾張兒童座椅?</label><select name="chair"><option>0 (不需要)</option><option>1</option><option>2</option><option>3</option></select></div>
-<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無(一般為葷食)</option><option>有(底下備註有幾人需要)</option></select></div>
+<div class="fg"><label>是否有葷素?</label><select name="diet"><option>無(一般為葷食)</option><option>有(底下請備註有幾人需要唷)</option></select></div>
 <div class="fg"><label>請問當天預計如何前往婚宴會館？</label><select name="car"><option>開車前往，需要 1 個車位</option><option>開車前往，需要 2 個車位（若攜家帶眷分開抵達）</option><option>搭乘大眾運輸 / 計程車（不需車位）</option><option>尚不確定（近婚期會再與您確認）</option><option>其他</option></select></div>
 <div class="fg"><label>需要實體喜帖寄送地址（選填）</label><input type="text" name="addr" placeholder="若需紙本喜帖請填寫郵遞區號與地址"></div>
 </div>
@@ -139,7 +139,7 @@ function tm(){
   else{
     a.load();
     a.play().then(()=>{p=1;b.classList.add("spin")}).catch((err)=>{
-      alert("音樂無法播放（" + err.name + "），請直接測試 https://elaine8423.github.io/uchen-elaine/music1.mp3 是否能開啟。");
+      alert("音樂無法播放（" + err.name + "），請直接測試 https://elaine8423.github.io/uchen-elaine/music.mp3 是否能開啟。");
     });
   }
 }
