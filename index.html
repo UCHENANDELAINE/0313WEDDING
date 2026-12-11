@@ -13,44 +13,44 @@
 @font-face{font-family:'jf-openhuninn';src:url('https://cdn.jsdelivr.net/gh/justfont/open-huninn-font@master/font/jf-openhuninn-2.0.woff2') format('woff2');font-display:swap}
 :root{--bg:#F4F7FA;--card:#FFF;--pri:#5A7694;--acc:#B0C4D8;--txt:#384452}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);line-height:1.8;display:flex;justify-content:center}
+body{font-family:'jf-openhuninn',sans-serif;background:#E3EAF0;color:var(--txt);line-height:1.85;display:flex;justify-content:center}
 .box{width:100%;max-width:480px;background:var(--bg);min-height:100vh;box-shadow:0 10px 30px rgba(0,0,0,.08);position:relative;animation:fade 1s ease}
 @keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
 .m-btn{position:fixed;top:16px;right:16px;z-index:99;background:rgba(255,255,255,.92);border:1px solid var(--acc);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 .spin{animation:rot 4s linear infinite}@keyframes rot{100%{transform:rotate(360deg)}}
-.hero{text-align:center;padding:18px 20px 26px;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
-.en{letter-spacing:3px;font-size:12px;color:var(--pri);margin-top:2px;margin-bottom:10px}
-.pic{width:72%;max-width:276px;margin:0 auto 14px;border-radius:300px 300px 24px 24px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
-.pic img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
-h1{font-size:clamp(13px,3.6vw,15px);font-weight:300;letter-spacing:1.5px;margin-bottom:18px;white-space:nowrap;color:#4A5866}
-.names{font-size:35px;font-weight:700;letter-spacing:3px;line-height:1.25;margin-top:2px;color:var(--pri)}
-.date{font-size:14px;font-weight:700;letter-spacing:1.5px;color:#6A7885;margin-top:6px}
+.hero{text-align:center;padding:24px 24px 36px;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(to bottom,#DFE8F2,var(--bg))}
+.en{letter-spacing:3px;font-size:12px;color:var(--pri);margin-top:0;margin-bottom:12px}
+.pic{width:68%;max-width:252px;margin:0 auto 18px;border-radius:999px 999px 24px 24px;overflow:hidden;border:5px solid #FFF;box-shadow:0 10px 25px rgba(90,118,148,.18)}
+.pic img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+h1{font-size:clamp(13px,3.6vw,15px);font-weight:300;letter-spacing:1.5px;margin-bottom:20px;white-space:nowrap;color:#4A5866}
+.names{font-size:35px;font-weight:700;letter-spacing:3px;line-height:1.3;margin-top:2px;color:var(--pri)}
+.date{font-size:14px;font-weight:700;letter-spacing:1.5px;color:#6A7885;margin-top:8px}
 .sec{padding:60px 25px;text-align:center}
-h2{font-size:21px;color:var(--pri);letter-spacing:3px;margin-bottom:18px}
-h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);margin:8px auto 0}
-.card{background:var(--card);padding:26px 20px;border-radius:18px;border:1px solid #E1E8F0;box-shadow:0 5px 20px rgba(0,0,0,.03)}
-.lbl{font-size:12px;color:var(--pri);letter-spacing:2px}
-.val{font-size:16px;margin:3px 0}
-.sub{font-size:14px;color:#6A7885;margin-bottom:16px}
-.cal{margin:14px auto 22px;max-width:300px;background:#F9FBFD;border:1px solid #E1E8F0;border-radius:14px;padding:14px 12px}
-.cal-head{font-size:14px;font-weight:700;color:var(--pri);letter-spacing:2px;margin-bottom:10px}
-.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:12px;align-items:center}
+h2{font-size:21px;color:var(--pri);letter-spacing:3px;margin-bottom:20px}
+h2::after{content:'';display:block;width:40px;height:1px;background:var(--acc);margin:10px auto 0}
+.card{background:var(--card);padding:30px 22px;border-radius:18px;border:1px solid #E1E8F0;box-shadow:0 5px 20px rgba(0,0,0,.03)}
+.lbl{font-size:12px;color:var(--pri);letter-spacing:2px;margin-top:4px}
+.val{font-size:16px;margin:4px 0}
+.sub{font-size:14px;color:#6A7885;margin-bottom:18px}
+.cal{margin:18px auto 24px;max-width:300px;background:#F9FBFD;border:1px solid #E1E8F0;border-radius:14px;padding:16px 14px}
+.cal-head{font-size:14px;font-weight:700;color:var(--pri);letter-spacing:2px;margin-bottom:12px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font-size:12px;align-items:center}
 .cal-w{color:#8A99A8;font-size:11px;padding-bottom:4px}
 .cal-d{height:32px;display:flex;align-items:center;justify-content:center;color:var(--txt)}
 .cal-heart{position:relative;color:#D65A75;font-weight:700;z-index:1}
 .cal-heart svg{position:absolute;width:32px;height:32px;top:50%;left:50%;transform:translate(-50%,-48%);z-index:-1;pointer-events:none}
 .addr-link{color:#6A7885;text-decoration:underline;text-underline-offset:3px}
-.map-wrap{margin:14px 0 18px;border-radius:12px;overflow:hidden;border:1px solid #E1E8F0}
+.map-wrap{margin:16px 0 20px;border-radius:12px;overflow:hidden;border:1px solid #E1E8F0}
 .map-wrap iframe{width:100%;height:220px;border:0;display:block}
-.btn{display:inline-block;padding:10px 22px;background:var(--pri);color:#FFF;text-decoration:none;border-radius:25px;font-size:14px}
+.btn{display:inline-block;padding:11px 24px;background:var(--pri);color:#FFF;text-decoration:none;border-radius:25px;font-size:14px}
 .form{text-align:left}
-.fg{margin-bottom:18px}
-.fg label{display:block;font-size:14px;margin-bottom:5px;color:var(--pri)}
-.fg input,.fg select,.fg textarea{width:100%;padding:10px 12px;border:1px solid #CFD9E3;border-radius:8px;font-family:inherit;font-size:15px;background:#F9FBFD;color:var(--txt)}
-.s-btn{width:100%;padding:14px;background:var(--pri);color:#FFF;border:none;border-radius:8px;font-size:16px;font-family:inherit;letter-spacing:2px;cursor:pointer;margin-top:8px}
+.fg{margin-bottom:20px}
+.fg label{display:block;font-size:14px;margin-bottom:6px;color:var(--pri)}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px 14px;border:1px solid #CFD9E3;border-radius:8px;font-family:inherit;font-size:15px;background:#F9FBFD;color:var(--txt)}
+.s-btn{width:100%;padding:14px;background:var(--pri);color:#FFF;border:none;border-radius:8px;font-size:16px;font-family:inherit;letter-spacing:2px;cursor:pointer;margin-top:10px}
 #ok{display:none;text-align:center;padding:25px 10px;color:var(--pri);line-height:1.9}
-footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
-.invite-sec{position:relative;overflow:hidden;min-height:420px;display:flex;flex-direction:column;justify-content:center}
+footer{text-align:center;padding:34px 20px;font-size:13px;color:#8A99A8}
+.invite-sec{position:relative;overflow:hidden;min-height:430px;display:flex;flex-direction:column;justify-content:center}
 .invite-bg{position:absolute;top:50%;left:0;transform:translateY(-50%);width:100%;height:auto;opacity:0.18;pointer-events:none;z-index:0}
 .invite-sec>*:not(.invite-bg){position:relative;z-index:1}
 </style>
@@ -70,7 +70,7 @@ footer{text-align:center;padding:30px 20px;font-size:13px;color:#8A99A8}
 <section class="sec invite-sec">
 <img src="photo.jpg" class="invite-bg" alt="">
 <h2>誠摯邀請</h2>
-<p style="font-size:15px;color:#4A5866;line-height:2.1">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會，一起吃好喝好、分享我們的喜悅♡</p>
+<p style="font-size:15px;color:#4A5866;line-height:2.15">📣系統通知<br>經過長期的測試與Debug，我們的感情版本已穩定<br>決定在這個特別的日子正式上線「婚姻 1.0」!<br>誠摯邀請生命中最重要的核心用戶您，<br>前來參加這場盛大的發布會，一起吃好喝好、分享我們的喜悅♡</p>
 </section>
 
 <section class="sec">
